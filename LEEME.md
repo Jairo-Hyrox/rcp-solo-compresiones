@@ -27,6 +27,8 @@ pnpm build      # verificación de producción
 | Logo de ACES (arriba, en "Respaldo y pruebas" y en el pie) | `data/documents.ts` (`ACES_LOGO`) y `public/aces-logo.png`; solo se muestra el logo, sin fechas ni vigencias |
 | Documentos verificables del certificado | `data/documents.ts` (`VERIFIED_DOCUMENTS`, vacío: no se muestra nada) |
 | Logo y foto del encabezado | `public/innova-logo.png`, `public/rcp-hero.jpg` |
+| Página de oferta `/oferta` (hora límite del precio, fecha del taller, enlace de pago, precios) | `public/oferta.html`, bloque `CFG` al final del archivo |
+| Miniatura para compartir `/oferta` | `public/og-oferta.jpg` (1200×630; dice "hasta el 11 dic", hay que rehacerla en cada oferta) |
 
 ## Paleta de marca (tomada del logo y del flyer)
 
