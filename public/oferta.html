@@ -89,7 +89,12 @@ h3.big{font-size:23px;line-height:1.15;letter-spacing:-.015em;font-weight:900;ma
 .steps span{display:block;color:var(--soft);font-size:14.5px;margin-top:2px}
 .steps .btn{margin-top:10px;min-height:48px;font-size:15px}
 .yappy{margin-top:4px;background:var(--panel2);border:1px dashed var(--line);border-radius:12px;padding:12px 14px;font-size:14px;color:var(--soft)}
-.yappy b{color:var(--fg)}
+.steps .yappy b{display:inline;font-size:inherit;color:var(--fg)}
+.yp{display:flex;align-items:center;gap:12px;margin-top:12px;background:linear-gradient(135deg,rgba(251,198,8,.13),rgba(237,50,13,.10));border:1.5px solid rgba(251,198,8,.55);border-radius:15px;padding:12px 14px}
+.yp .tag{flex:none;background:var(--sun);color:#0b0b0c;font-weight:900;font-size:13px;letter-spacing:.08em;padding:7px 10px;border-radius:9px}
+.yp p{font-size:14px;line-height:1.35;color:var(--soft)}
+.yp b{color:var(--fg)}
+.yp .nm{display:inline-block;color:#0b0b0c;background:var(--sun);border-radius:7px;padding:1px 8px;font-size:15.5px;font-weight:900;letter-spacing:.01em}
 
 /* ---------- Listas ---------- */
 .list{list-style:none}
@@ -192,6 +197,7 @@ details p+p{padding-top:0;margin-top:-6px}
   <div class="cta">
     <a class="btn pay" id="cta1" href="#" data-act="main">Pagar $25 y asegurar mi cupo</a>
     <a class="btn ghost" id="ask1" href="#" data-act="ask">Primero tengo una pregunta</a>
+    <div class="yp" data-s="oferta"><span class="tag">YAPPY</span><p>También puedes pagar con Yappy. Búscanos en el <b>directorio comercial</b> como <span class="nm">Innovafit</span></p></div>
     <p class="note" id="note1">Cupo máximo: 25 personas.</p>
   </div>
 
@@ -199,7 +205,7 @@ details p+p{padding-top:0;margin-top:-6px}
     <h2>Así reservas tu cupo</h2>
     <ol class="steps">
       <li><div><b>Pagas $25</b><span>Con tarjeta de crédito o débito en el botón de arriba.</span>
-        <div class="yappy" style="margin-top:8px">¿Prefieres Yappy? Paga al <b style="white-space:nowrap">6330-7958</b>, contacto <b style="white-space:nowrap">innovafit</b>.</div></div></li>
+        <div class="yappy" style="margin-top:8px"><b>¿Prefieres Yappy?</b> Abre Yappy, entra al <b>directorio comercial</b> y busca <b style="white-space:nowrap">Innovafit</b>. También puedes pagar al <b style="white-space:nowrap">6330-7958</b>.</div></div></li>
       <li><div><b>Me envías el comprobante</b><span>Por WhatsApp, directo conmigo (Coach Jairo).</span>
         <a class="btn wa" href="#" data-act="paid">Enviar mi comprobante</a></div></li>
       <li><div><b>Recibes tu acceso</b><span>Te mando el enlace de Zoom y el manual digital.</span></div></li>
@@ -260,7 +266,7 @@ details p+p{padding-top:0;margin-top:-6px}
     </details>
     <details>
       <summary>¿Cómo puedo pagar?</summary>
-      <p>Con tarjeta de crédito o débito en el botón de pago, o por Yappy al 6330-7958 (contacto: innovafit). Cuando pagues, envíame el comprobante por WhatsApp y te mando el enlace de Zoom y el manual digital.</p>
+      <p>Con tarjeta de crédito o débito en el botón de pago, o por Yappy: búscanos como <b>Innovafit</b> en el directorio comercial de Yappy (también al 6330-7958). Cuando pagues, envíame el comprobante por WhatsApp y te mando el enlace de Zoom y el manual digital.</p>
     </details>
     <details>
       <summary>¿Y si somos varios?</summary>
