@@ -5,7 +5,7 @@ import './globals.css'
 export const metadata: Metadata = {
   title: 'RCP Solo Compresiones | Formación online',
   description:
-    'Formación online de RCP Solo Compresiones con práctica interactiva por Zoom. Sábado 5 de diciembre de 2026, 13:00 (hora de Panamá).',
+    'Formación online de RCP Solo Compresiones con práctica interactiva por Zoom. Sábado 12 de diciembre de 2026, 13:00 (hora de Panamá).',
   metadataBase: new URL('https://rcp-solo-compresiones.vercel.app'),
   openGraph: {
     type: 'website',
@@ -13,13 +13,13 @@ export const metadata: Metadata = {
     siteName: 'Innova Training',
     url: '/',
     title: 'RCP Solo Compresiones | Formación online',
-    description: 'Formación online por Zoom. Sábado 5 de diciembre de 2026, 13:00 (hora de Panamá).',
+    description: 'Formación online por Zoom. Sábado 12 de diciembre de 2026, 13:00 (hora de Panamá).',
     images: [{ url: '/og-image.jpg', width: 1200, height: 630, alt: 'RCP Solo Compresiones — Innova Training' }],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'RCP Solo Compresiones | Formación online',
-    description: 'Formación online por Zoom. Sábado 5 de diciembre de 2026, 13:00 (hora de Panamá).',
+    description: 'Formación online por Zoom. Sábado 12 de diciembre de 2026, 13:00 (hora de Panamá).',
     images: ['/og-image.jpg'],
   },
   generator: 'v0.app',

@@ -20,7 +20,7 @@ pnpm build      # verificación de producción
 | Qué | Archivo |
 |---|---|
 | Enlace de WhatsApp, precio, nombre | `config/site.ts` |
-| Fecha y hora del curso (5 dic 2026, 13:00 Panamá) | `data/event.ts` |
+| Fecha y hora del curso (12 dic 2026, 13:00 Panamá) | `data/event.ts` |
 | Colores de marca | `app/globals.css` (bloque `@theme`) |
 | Copy de la Copywriter (literal) | `data/copy.ts`, `data/faq.ts`, `data/features.ts` |
 | Textos nuevos del juego, XP y calendario | `data/gamification.ts` |
