@@ -20,15 +20,15 @@ pnpm build      # verificación de producción
 | Qué | Archivo |
 |---|---|
 | Enlace de WhatsApp, precio, nombre | `config/site.ts` |
-| Fecha y hora del curso (12 dic 2026, 13:00 Panamá) | `data/event.ts` |
+| Fecha y hora del curso (16 ene 2027, 13:00 Panamá) | `data/event.ts` |
 | Colores de marca | `app/globals.css` (bloque `@theme`) |
 | Copy de la Copywriter (literal) | `data/copy.ts`, `data/faq.ts`, `data/features.ts` |
 | Textos nuevos del juego, XP y calendario | `data/gamification.ts` |
 | Logo de ACES (arriba, en "Respaldo y pruebas" y en el pie) | `data/documents.ts` (`ACES_LOGO`) y `public/aces-logo.png`; solo se muestra el logo, sin fechas ni vigencias |
 | Documentos verificables del certificado | `data/documents.ts` (`VERIFIED_DOCUMENTS`, vacío: no se muestra nada) |
 | Logo y foto del encabezado | `public/innova-logo.png`, `public/rcp-hero.jpg` |
-| Página de oferta `/oferta` (hora límite del precio, fecha del taller, enlace de pago, precios) | `public/oferta.html`, bloque `CFG` al final del archivo |
-| Miniatura para compartir `/oferta` | `public/og-oferta.jpg` (1200×630; dice "hasta el 11 dic", hay que rehacerla en cada oferta) |
+| Página `/oferta` (fecha del taller, precio, enlace de pago, y si hay oferta con cuenta regresiva) | `public/oferta.html`, bloque `CFG` (`oferta: false` = precio normal; `true` + `limite` = oferta) |
+| Miniatura para compartir `/oferta` | `public/og-oferta.jpg` (1200×630; trae la fecha y el precio escritos, hay que rehacerla en cada taller) |
 
 ## Paleta de marca (tomada del logo y del flyer)
 
